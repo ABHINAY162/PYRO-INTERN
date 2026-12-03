@@ -2,11 +2,11 @@
 
 Solutions to the Pyro Telecom internship assignment covering SS7 signalling, SMS delivery, SIM OTA provisioning, SQL analysis, Python data processing, and TBCD encoding/decoding.
 
-> **Author:** M. Himamanth Kumar  
-> **Email:** himamanthkumarm@gmail.com  
-> **LinkedIn:** [Himamanth Kumar](https://www.linkedin.com/in/himamanth-kumar-236929263/)  
-> **GitHub:** [himamanth-kumar](https://github.com/himamanth-kumar)  
-> **Repository:** [Pyro-SS7-Internship-Assignment](https://github.com/himamanth-kumar/Pyro-SS7-Internship-Assignment)
+> **Author:** Bachu Abhinay 
+> **Email:** abhinaybachu490@gmail.com
+> **LinkedIn:** https://www.linkedin.com/in/bachu-abhinay-60274b422?utm_source=share_via&utm_content=profile&utm_medium=member_android  
+> **GitHub:** https://github.com/ABHINAY162
+> **Repository:** https://github.com/ABHINAY162/PYRO-INTERN
 
 ---
 
